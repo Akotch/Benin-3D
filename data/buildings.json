@@ -1,0 +1,209 @@
+{
+  "about": "What we know, or estimate, about single buildings. Key: OpenStreetMap id. floors counts the ground floor. 'from' says where the number comes from.",
+  "w272739400": {
+    "name": "Sofitel Cotonou Marina",
+    "floors": 7,
+    "front": "hotel",
+    "color": "#efe6d4",
+    "canopy": true,
+    "from": "7 floors: amimagazine.global, Sofitel Cotonou Marina Hotel & Spa"
+  },
+  "w418199686": {
+    "name": "Golden Tulip Le Diplomate",
+    "slab": {
+      "floors": 7,
+      "front": "punched",
+      "color": "#e4e4e1",
+      "accent": "#b34a40",
+      "wide": 17
+    },
+    "floors": 1,
+    "front": "office",
+    "color": "#ddd9cf",
+    "from": "Counted on openly licensed photos: commons.wikimedia.org, Tour cycliste du Bénin 2026 - Grand prix de Cotonou 49 and 145. Where the tall part stands in the outline is an estimate."
+  },
+  "w418199685": {
+    "name": "Novotel Cotonou Orisha",
+    "floors": 5,
+    "front": "balcony",
+    "color": "#f0e4cf",
+    "from": "estimate"
+  },
+  "w418199684": {
+    "name": "ibis Cotonou",
+    "floors": 4,
+    "front": "punched",
+    "color": "#ecdcc4",
+    "from": "estimate"
+  },
+  "w418199703": {
+    "floors": 5,
+    "front": "balcony",
+    "color": "#f0e4cf",
+    "from": "estimate"
+  },
+  "w418092830": {
+    "name": "MTN Bénin",
+    "floors": 6,
+    "front": "curtain",
+    "color": "#ffffff",
+    "from": "estimate"
+  },
+  "w272739650": {
+    "name": "Centre International de Conférences",
+    "floors": 1,
+    "front": "office",
+    "color": "#e8e2d4",
+    "roof": "dome",
+    "from": "Drawn from 2025 photos of the renovated Dôme on commons.wikimedia.org. Its size is estimated.",
+    "skip": true
+  },
+  "w1298180597": {
+    "floors": 3,
+    "front": "office",
+    "color": "#ece4d2",
+    "from": "estimate"
+  },
+  "w272739399": {
+    "floors": 3,
+    "front": "office",
+    "color": "#f2ece0",
+    "from": "estimate"
+  },
+  "foreign-affairs": {
+    "at": [
+      6.35283,
+      2.4011
+    ],
+    "name": "Ministère des Affaires étrangères",
+    "floors": 6,
+    "front": "office",
+    "color": "#e9e9e7",
+    "fins": true,
+    "from": "Counted on commons.wikimedia.org/wiki/File:Une_aperçue_du_bâtiment_Ministère_des_affaires_Etrangères_à_Cotonou_au_Bénin.jpg"
+  },
+  "tours-administratives": {
+    "at": [
+      6.353945,
+      2.40125
+    ],
+    "floors": 7,
+    "front": "office",
+    "color": "#d3c0a6",
+    "from": "Counted on the same photo, roughly"
+  },
+  "w418092829": {
+    "name": "Ambassade du Japon",
+    "floors": 2,
+    "front": "office",
+    "color": "#f6f4ee",
+    "from": "The owner of this project confirmed that this compound is the embassy. Floors and colors are estimates."
+  },
+  "w418092853": {
+    "name": "Ambassade du Japon",
+    "floors": 2,
+    "front": "office",
+    "color": "#f6f4ee",
+    "from": "The owner of this project confirmed that this compound is the embassy. Floors and colors are estimates."
+  },
+  "w418092837": {
+    "floors": 1,
+    "front": "villa",
+    "color": "#f1ece0",
+    "roof": "tile",
+    "from": "The owner of this project confirmed that this compound is the embassy. Floors and colors are estimates."
+  },
+  "w418092831": {
+    "floors": 1,
+    "front": "villa",
+    "color": "#f1ece0",
+    "from": "The owner of this project confirmed that this compound is the embassy. Floors and colors are estimates."
+  },
+  "w418092848": {
+    "name": "Nigeria House",
+    "floors": 3,
+    "front": "office",
+    "color": "#fbfaf6",
+    "from": "Counted on https://commons.wikimedia.org/wiki/File:Nigeria_House_Cotonou.jpg"
+  },
+  "w418202317": {
+    "name": "Ministère du Plan et du Développement",
+    "floors": 3,
+    "front": "ribbon",
+    "color": "#ecd3a8",
+    "from": "Counted on https://commons.wikimedia.org/wiki/File:Ministère_du_plan_et_de_dévéloppement_au_Bénin._01.jpg. Which outline it is, is an estimate."
+  },
+  "w418201959": {
+    "name": "Caisse des dépôts et consignations",
+    "floors": 5,
+    "front": "curtain",
+    "color": "#ffffff",
+    "bigroof": true,
+    "from": "Counted on https://commons.wikimedia.org/wiki/File:Caisse_des_dépôts_et_consignation_au_Bénin_01.jpg"
+  },
+  "tresor": {
+    "at": [
+      6.35425,
+      2.399
+    ],
+    "name": "Direction générale du Trésor",
+    "floors": 4,
+    "front": "punched",
+    "color": "#dcc9ab",
+    "from": "Counted on https://commons.wikimedia.org/wiki/File:Direction_des_trésors_publics_du_Bénin.jpg. Which outline it is, is an estimate."
+  },
+  "w1584445506": {
+    "floors": 5,
+    "front": "ribbon",
+    "color": "#fbfaf6",
+    "from": "Counted on a drone video of the Bio Guéra crossing, May 2026"
+  },
+  "w418179195": {
+    "floors": 2,
+    "front": "louvre",
+    "color": "#d9d4c8",
+    "from": "Seen on a drone video of the Bio Guéra crossing, May 2026"
+  },
+  "w418154436": {
+    "floors": 4,
+    "front": "strip",
+    "color": "#efb27c",
+    "from": "Counted on a drone video of the Bio Guéra crossing, May 2026"
+  },
+  "w418176825": {
+    "floors": 3,
+    "front": "ribbon",
+    "color": "#fbfaf6",
+    "from": "Seen on a drone video of the Bio Guéra crossing, May 2026"
+  },
+  "w418176826": {
+    "floors": 2,
+    "front": "office",
+    "color": "#f6efe2",
+    "from": "Seen on a drone video of the Bio Guéra crossing, May 2026"
+  },
+  "w1475569336": {
+    "floors": 4,
+    "front": "louvre",
+    "color": "#d9cdb8",
+    "from": "gouv.bj/article/2486"
+  },
+  "w272735625": {
+    "floors": 2,
+    "front": "office",
+    "color": "#e9c98f",
+    "from": "The style of the port offices on https://commons.wikimedia.org/wiki/File:L'ENTRÉE_DU_PORT_DE_COTONOU_DIRECTION_GÉNÉRALE_02.jpg"
+  },
+  "w419121022": {
+    "floors": 2,
+    "front": "office",
+    "color": "#e6bfae",
+    "from": "The same photo"
+  },
+  "w419121024": {
+    "floors": 2,
+    "front": "office",
+    "color": "#e6bfae",
+    "from": "The same photo"
+  }
+}

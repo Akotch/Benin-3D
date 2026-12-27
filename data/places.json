@@ -1,0 +1,199 @@
+{
+  "about": "Places added or corrected by hand. Every other name comes from OpenStreetMap. To add one, copy an entry. at is [latitude, longitude].",
+  "add": [
+    {
+      "name": "Le Dôme, Centre International de Conférences",
+      "kind": "sight",
+      "at": [
+        6.34977,
+        2.3968
+      ]
+    },
+    {
+      "name": "Embassy of Japan",
+      "local": "Ambassade du Japon",
+      "kind": "embassy",
+      "at": [
+        6.34838,
+        2.39975
+      ],
+      "note": "South of MTN, on the side street toward Novotel.",
+      "source": "https://www.bj.emb-japan.go.jp/pdf/map.pdf"
+    },
+    {
+      "name": "Port wall murals",
+      "local": "Mur du Port",
+      "kind": "sight",
+      "at": [
+        6.35042,
+        2.4262
+      ],
+      "note": "The painted port wall. The panels here are original patterns, not copies of the artists' murals.",
+      "source": "https://www.gouv.bj/article/1740/"
+    },
+    {
+      "name": "Cité Ministérielle",
+      "kind": "government",
+      "at": [
+        6.351138,
+        2.404572
+      ],
+      "note": "Ten ministry buildings of six floors.",
+      "source": "https://www.gouv.bj/article/2486/"
+    },
+    {
+      "name": "BCEAO Tower",
+      "local": "Tour BCEAO",
+      "kind": "bank",
+      "at": [
+        6.353473,
+        2.426703
+      ],
+      "note": "64 m tall.",
+      "source": "https://www.skyscrapercenter.com/building/bceao-building/9698"
+    },
+    {
+      "name": "Sofitel Cotonou Marina",
+      "kind": "hotel",
+      "building": "w272739400"
+    },
+    {
+      "name": "Présidence de la République",
+      "kind": "government",
+      "at": [
+        6.35075,
+        2.4098
+      ]
+    },
+    {
+      "name": "Embassy of France",
+      "local": "Ambassade de France",
+      "kind": "embassy",
+      "at": [
+        6.35162,
+        2.41375
+      ]
+    },
+    {
+      "name": "Palais des Congrès",
+      "kind": "sight",
+      "at": [
+        6.3488,
+        2.4052
+      ]
+    },
+    {
+      "name": "Embassy of the USA",
+      "local": "Ambassade des États-Unis",
+      "kind": "embassy",
+      "at": [
+        6.35083,
+        2.40302
+      ]
+    },
+    {
+      "name": "Tamarin",
+      "kind": "food",
+      "at": [
+        6.35154,
+        2.42013
+      ]
+    },
+    {
+      "name": "Le Pavillon",
+      "kind": "sight",
+      "at": [
+        6.35026,
+        2.396
+      ],
+      "note": "Cinemas, casino and restaurants in the Sofitel park.",
+      "source": "https://www.loosvanvliet.nl/en/project/200/park-sofitel-hotel-cotonou"
+    },
+    {
+      "name": "Nigeria House",
+      "kind": "embassy",
+      "at": [
+        6.35058,
+        2.39922
+      ]
+    },
+    {
+      "name": "Caisse des dépôts et consignations",
+      "kind": "bank",
+      "at": [
+        6.35284,
+        2.42291
+      ]
+    },
+    {
+      "name": "Haute Autorité de l’audiovisuel et de la communication",
+      "kind": "government",
+      "at": [
+        6.35084,
+        2.41976
+      ]
+    },
+    {
+      "name": "Ministère de la Justice, annexe",
+      "kind": "government",
+      "at": [
+        6.3523,
+        2.4221
+      ]
+    },
+    {
+      "name": "Direction générale du Trésor",
+      "kind": "government",
+      "at": [
+        6.35425,
+        2.399
+      ]
+    },
+    {
+      "name": "Port Autonome de Cotonou, direction générale",
+      "kind": "government",
+      "at": [
+        6.35034,
+        2.42525
+      ]
+    }
+  ],
+  "rename": {
+    "Centre international de conférence": "Centre International de Conférences",
+    "Ambassade des États-Unis d'Amérique": "Ambassade des États-Unis",
+    "HOYEL LE PAQUEBOT": "Hôtel Le Paquebot",
+    "Golden Tulip": "Hôtel Le Diplomate (Golden Tulip)",
+    "L'Amazone": "Statue de l'Amazone",
+    "Centre Cultutel Americain": "Centre culturel américain",
+    "hôtel de l'Entente": "Hôtel de l'Entente",
+    "PREFECTURE": "Préfecture",
+    "Saach Assurancrs": "Saach Assurances",
+    "Livinston": "Livingstone",
+    "Hôtel Best western plus": "Best Western Plus",
+    "Hall de Convention": "Centre International de Conférences",
+    "Ministère de l'environement, de l'habitat e de l'urbanisme": "Ministère du Cadre de vie"
+  },
+  "leaveOut": [
+    "Ancien palais",
+    "Villa en face golden tulip",
+    "SS",
+    "Agence Boa Bénin",
+    "JESA",
+    "Cocotier",
+    "Fire agency",
+    "Bouche d'incendie",
+    "Hautes tensions",
+    "Vendeur de coco",
+    "Vendeuse de fruit",
+    "Zones 5 House",
+    "Boîte VIP en cours",
+    "FADOUL",
+    "Oscar Changeset",
+    "poste photocopie",
+    "BIJOUTERIE DU RENOUVEAU",
+    "Cotonou",
+    "Marine Militaire",
+    "Hall de Convention",
+    "Centre international de conférence"
+  ]
+}

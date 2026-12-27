@@ -1,0 +1,26 @@
+{
+  "name": "benin3d",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "(MIT AND ODbL-1.0)",
+  "description": "A free 3D model of Benin for games and other projects",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "start": "node tools/serve.mjs",
+    "surfaces": "python3 src/textures.py"
+  },
+  "dependencies": {
+    "earcut": "^3.3.0",
+    "polygon-clipping": "^0.15.7"
+  },
+  "author": "Akotch",
+  "homepage": "https://akotch.github.io/Benin-3D/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Akotch/Benin-3D.git"
+  }
+}

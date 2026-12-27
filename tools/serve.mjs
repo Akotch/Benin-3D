@@ -1,0 +1,4 @@
+// Shows the project at http://localhost:8080
+import http from "http"; import fs from "fs"; import path from "path";
+const root = path.resolve(import.meta.dirname, ".."), types = { html: "text/html", js: "text/javascript", json: "application/json", jpg: "image/jpeg", png: "image/png", glb: "model/gltf-binary" };
+http.createServer((q, r) => { let f = path.resolve(root, "." + decodeURIComponent(q.url.split("?")[0])); if (f !== root && !f.startsWith(root + path.sep)) return r.writeHead(403).end(); if (fs.existsSync(f) && fs.statSync(f).isDirectory()) { if (!q.url.split("?")[0].endsWith("/")) return r.writeHead(301, { location: q.url.split("?")[0] + "/" }).end(); f = path.join(f, "index.html"); } fs.readFile(f, (e, b) => { r.writeHead(e ? 404 : 200, { "content-type": types[f.split(".").pop()] ?? "application/octet-stream" }); r.end(e ? "Not found" : b); }); }).listen(8080, "127.0.0.1", () => console.log("Open http://localhost:8080"));

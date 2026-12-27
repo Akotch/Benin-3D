@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Benin3D: Boulevard de la Marina</title><meta name="description" content="Benin3D, a free 3D model of Cotonou for games">
+<style>
+:root{--ink:#1c2a24;--soft:#5b6a62;--card:#fbf7ee;--line:#e3dac6;--palm:#1f6b46;--earth:#b4532a;--sun:#f0bd2e}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#bcd8e6;color:var(--ink);font:15px/1.4 "Avenir Next","Segoe UI",system-ui,sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+button,input{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+#side{position:fixed;left:16px;top:16px;bottom:16px;width:312px;background:var(--card);border-radius:14px;display:flex;flex-direction:column;box-shadow:0 8px 30px #14241c40;overflow:hidden}
+#side header{padding:16px 18px 10px}h1{font-size:23px;line-height:1.1;margin:0;letter-spacing:-.02em}h1 b{color:var(--earth)}header p{margin:5px 0 0;color:var(--soft);font-size:13.5px}
+#find{margin:0 14px 10px;padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:#fff;width:calc(100% - 28px)}
+#kinds{display:flex;flex-wrap:wrap;gap:5px;padding:0 14px 10px;border-bottom:1px solid var(--line)}#kinds button{border:1px solid var(--line);background:none;border-radius:99px;padding:3px 10px;font-size:13px}#kinds button[aria-pressed=true]{background:var(--palm);border-color:var(--palm);color:#fff}
+#list{overflow:auto;flex:1;margin:0;padding:4px 0;list-style:none}#list button{display:flex;gap:10px;align-items:baseline;width:100%;text-align:start;border:0;background:none;padding:7px 18px}#list button:hover{background:#f1e9d8}#list i{flex:none;width:9px;height:9px;border-radius:99px}#list small{display:block;color:var(--soft);font-size:12.5px}#list h2{font-size:13px;margin:10px 18px 3px;color:var(--earth)}
+#modes{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);margin-left:164px;display:flex;background:var(--card);border-radius:12px;padding:4px;box-shadow:0 6px 22px #14241c40}#modes button{border:0;background:none;padding:9px 15px;border-radius:9px;white-space:nowrap}#modes button[aria-pressed=true]{background:var(--ink);color:#fff}#modes span{width:1px;background:var(--line);margin:6px 4px}
+#hint{position:fixed;left:50%;margin-left:164px;transform:translateX(-50%);bottom:78px;background:#1c2a24d9;color:#fff;padding:6px 13px;border-radius:9px;font-size:13.5px;white-space:nowrap}#hint:empty{display:none}
+#card{position:fixed;right:16px;top:16px;width:290px;background:var(--card);border-radius:14px;padding:15px 17px;box-shadow:0 8px 30px #14241c40}#card h2{margin:0 26px 3px 0;font-size:18px;line-height:1.2}#card p{margin:6px 0 0;font-size:14px}#card .k{color:var(--soft)}#card .x{position:absolute;right:9px;top:9px;border:0;background:none;font-size:20px;line-height:1;padding:5px 8px}#card a{color:var(--palm)}
+#labels{position:fixed;inset:0;pointer-events:none;overflow:hidden}#labels button{position:absolute;left:0;top:0;pointer-events:auto;border:0;background:#fbf7eef0;border-radius:7px;padding:3px 9px 3px 7px;font-size:13px;font-weight:600;white-space:nowrap;box-shadow:0 1px 6px #14241c45;display:flex;gap:6px;align-items:center}#labels i{width:8px;height:8px;border-radius:9px}
+#credit{position:fixed;right:8px;bottom:4px;font-size:11.5px;color:#1c2a24;background:#fbf7eec9;padding:2px 7px;border-radius:5px}#credit a{color:inherit}
+#pad{position:fixed;right:18px;bottom:88px;display:none;grid-template-columns:repeat(3,52px);gap:6px}#pad button{height:52px;border:0;border-radius:12px;background:#fbf7eee0;font-size:20px;touch-action:none;user-select:none}
+#wait{position:fixed;inset:0;display:grid;place-content:center;text-align:center;background:#cfe2e8;transition:opacity .6s;font-size:17px}#wait b{font-size:30px}
+#toggle{display:none}[hidden]{display:none!important}
+@media(max-width:760px){#side{left:8px;right:8px;width:auto;top:auto;bottom:8px;max-height:64vh}#side.shut #kinds,#side.shut #list,#side.shut #find,#side.shut header p{display:none}#toggle{display:block;position:absolute;right:10px;top:10px;border:1px solid var(--line);border-radius:9px;background:#fff;padding:6px 12px}#modes{margin-left:0;bottom:auto;top:10px;font-size:14px}#modes button{padding:8px 11px}#hint{margin-left:0;bottom:auto;top:62px;white-space:normal;width:max-content;max-width:92vw}#card{left:8px;right:8px;width:auto;top:64px}#credit{bottom:74px;right:auto;left:8px;font-size:10.5px}#side{z-index:2}#pad{bottom:104px!important}body.go #pad{display:grid}}
+@media(hover:none){body.go #pad{display:grid}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/"}}</script></head>
+<body><canvas id="view" aria-label="3D view of Cotonou"></canvas><div id="labels"></div>
+<aside id="side"><header><h1>Benin<b>3D</b></h1><p id="count">Boulevard de la Marina, Cotonou</p><button id="toggle">Places</button></header><input id="find" type="search" placeholder="Find a hotel, embassy, ministry…" aria-label="Find a place"><div id="kinds"></div><ul id="list"></ul></aside>
+<div id="card" hidden></div><div id="hint"></div><nav id="modes" aria-label="Ways to move"><button data-m="fly" aria-pressed="true">Look around</button><button data-m="walk" aria-pressed="false">Walk</button><button data-m="ride" aria-pressed="false">Ride a zem</button><span></span><button id="sun">Sunset</button></nav>
+<div id="pad"><i></i><button data-k="KeyW" aria-label="Forward">▲</button><i></i><button data-k="KeyA" aria-label="Turn left">◀</button><button data-k="KeyS" aria-label="Back">▼</button><button data-k="KeyD" aria-label="Turn right">▶</button></div>
+<div id="credit">Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>, ODbL. Built with <a href="https://opencities.dev" target="_blank" rel="noopener">OpenCities</a></div>
+<div id="wait"><p><b>Benin3D</b><br><span id="load">Building the boulevard…</span></p></div>
+<script type="module" src="viewer.js"></script></body></html>
